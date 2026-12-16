@@ -60,7 +60,7 @@ We formally verify two explicit finite counterexamples to Conjecture 1 in pure-k
 
 ## Formalization Scope and Verification Status
 
-- **Claims formalized in Lean 4:** 10 of 10 claims (`C01`–`C10`) are proved in pure-kernel Lean 4 (`v4.35.0`) and compared against `Challenge.lean` via `comparator.json` (companion archive: `https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation`).
+- **Claims formalized in Lean 4:** 10 of 10 claims (`C01`–`C10`) are proved in pure-kernel Lean 4 (`v4.35.0`) and listed in `comparator.json` alongside their `Challenge.lean` specifications (companion archive: `https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation`).
 - **Axioms:** standard Lean/Mathlib axioms only (`propext`, `Classical.choice`, `Quot.sound`); zero `sorry` in `Solution.lean` and all audited library declarations, zero `native_decide`, zero custom axioms.
 - **Disclosure:** This formalization and accompanying proof artifacts were generated and machine-checked by AI systems. No human mathematician has yet refereed the proof.
 
