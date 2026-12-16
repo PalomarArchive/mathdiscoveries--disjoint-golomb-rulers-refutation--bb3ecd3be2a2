@@ -1,12 +1,12 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
       "path": ".zenodo.json",
       "source_sha256": "0958435cc92c6ca07e4deaf42c2b16d5b965ee3e9202a52e031324f6f773a8cc",
       "source_lines": 32,
-      "reader_sha256": "8632280c24ac42dbcfbe94f0de0f51ad78c04484cc6a99e55057959b567dc578",
+      "reader_sha256": "0e4bfcbb70409e95f144008fecbcb1dff23388defc95e39f9d2573c2c71a0dfc",
       "reader_lines": 127,
       "summary": "standalone reader metadata export"
     },
@@ -18,7 +18,99 @@
       "reader_lines": 139,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "2da15f106dfeeec5f34ef0706031542081735b3bfc21883f690b3223085824fb",
-      "dossier_code_sha256": "7fac080d88b6a006a8f4a16cf9157d2bb0f52830158e765de12e0a9d182decee"
+      "dossier_code_sha256": "cdea0ad9866272dc3a683d7a29572132d492e618a970b8112d96ee061c6016b3",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "DisjointGolombRulersRefutation.lean",
@@ -28,7 +120,14 @@
       "reader_lines": 23,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "6e6ab6339990a248f8b72b5c605237e26cb3e0dceefc3a02ff77b17778ef32dd",
-      "dossier_code_sha256": "3186725dbd182bc74c1c291bebe12a94e166acb53861a9337512772697db3b75"
+      "dossier_code_sha256": "caf44f8d1c47d927c96a3ab2716b8d347e39ed4e3c93262f451079471c4c50c7",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ]
     },
     {
       "path": "DisjointGolombRulersRefutation/Core.lean",
@@ -38,7 +137,54 @@
       "reader_lines": 972,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "8036122a4d807b1a890e40688d29478ed7771fa0cff6800419b254b5f87066b5",
-      "dossier_code_sha256": "fc4b6044cfdf2a8d0fecac2ef4938f321b28508e9290d1c181f4ce7941f54b07"
+      "dossier_code_sha256": "e27edbd43218f4d7d54da06a3b195175552ebb955cc89d9495b79afbbc13f5ee",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ],
+        [
+          467,
+          false,
+          "decl_doc"
+        ],
+        [
+          606,
+          false,
+          "decl_doc"
+        ],
+        [
+          687,
+          false,
+          "decl_doc"
+        ],
+        [
+          765,
+          false,
+          "decl_doc"
+        ],
+        [
+          772,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "DisjointGolombRulersRefutation/Defs.lean",
@@ -48,7 +194,64 @@
       "reader_lines": 115,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "7ff7bd119baa9a520f44b78394655a2b2c6579fed1aa65015c4b2b4920edb5b5",
-      "dossier_code_sha256": "19ccf3fe203e104c7060223212f9942683b3a6552a51d2e0edcb8cd17e2ed93d"
+      "dossier_code_sha256": "a0bf0c2e3197013438119001e42cdfdbf7a19479bfd2b076841741cad56a94a5",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "DisjointGolombRulersRefutation/Sanity.lean",
@@ -58,7 +261,89 @@
       "reader_lines": 165,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "92523c03473d7e8a31790d674a9799f497098a7a9d4994294edf8304be09434b",
-      "dossier_code_sha256": "ce243632348a6bfe25346232693d54880e31bbed25717b728dbcf095e0646fc5"
+      "dossier_code_sha256": "ccab7c31ae6c9d9de44c3e8fc6b562332fec88d77c2ecc215ff6d9d796a2d856",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "DisjointGolombRulersRefutation/Verify.lean",
@@ -68,7 +353,14 @@
       "reader_lines": 260,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "b837bf54483b243a64c2a4ca6d6ac6ff556ffab9c7867c4c8418936645da7e51",
-      "dossier_code_sha256": "46741f78cc86f25ed74884b89f267fdca09a1553995397c4d4f14c42ac6c9a0d"
+      "dossier_code_sha256": "e55e968a60d6164cddd9f883fc7aaca9fc13674add52065f23778da2009449bc",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
     },
     {
       "path": "DisjointGolombRulersRefutation/fidelity.json",
@@ -102,7 +394,14 @@
       "reader_lines": 16,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "7d993d9a03367ce2216938206bd12c103e380fe12be584bda1510fd61eb6eba4",
-      "dossier_code_sha256": "26d8123f91574f7994800b2bedac0a123370efc92294b6e9ddc742568bad9bac"
+      "dossier_code_sha256": "79fa71931c7ff7d1701024318ef53992bc768498145c404c4b07d3b249530b4f",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
     },
     {
       "path": "lake-manifest.json",
