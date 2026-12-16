@@ -19,13 +19,14 @@ abstract: >-
   definitions IsDGRFamily, HasDGRIn, and IsLeastDGRScope and the refuted
   conjecture statement come from google-deepmind/formal-conjectures
   (commit 599cfdfc8758, FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean,
-  Apache-2.0); the (2, 9) counterexample (H(2, 9) = 46 and {1, ..., 47} \ {2})
-  was earlier disproved in Lean 4 by shubhamphal/disjoint-golomb-rulers
-  (2026-12-02, commit 9815a677) and google-deepmind/formal-conjectures#9022, and
-  this package provides a separate pure-kernel Lean 4 formalization of (2, 9)
-  while contributing the (1, 10) counterexample ({1, ..., 58} \ {3, 56},
-  H(1, 10) = 56) and all pure-kernel Lean 4 proofs in this repository. Generated
-  and checked by AI systems; no human mathematician has yet refereed the proof.
+  Apache-2.0); Conjecture 1 was earlier disproved at (2, 9) using H(2, 9) = 46
+  and {1, ..., 47} \ {2} in Lean 4 by shubhamphal/disjoint-golomb-rulers
+  (2026-12-02, commit 9815a677) and google-deepmind/formal-conjectures#9022;
+  this package provides a separate pure-kernel Lean 4 formalization of that
+  (2, 9) case and contributes the (1, 10) counterexample ({1, ..., 58} \ {3, 56},
+  H(1, 10) = 56) together with all pure-kernel Lean 4 proofs in this repository.
+  Generated and checked by AI systems; no human mathematician has yet refereed
+  the proof.
 keywords:
   - "Golomb rulers"
   - "disjoint Golomb rulers"
