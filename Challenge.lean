@@ -14,7 +14,9 @@ conjecture statement negated by `not_disjoint_golomb_rulers` are adapted from
 negate the upstream conjecture statement as `not_disjoint_golomb_rulers`, and
 add the package-specific counterexample sets and optimal rulers (`dgrA0`,
 `dgrA1`, `ruler0A`, `ruler0B`) together with all counterexample and refutation
-statements and proofs.
+statements and proofs (`dgrA0` / `(2, 9)` independently proves the 2026-12-02
+disproof in `shubhamphal/disjoint-golomb-rulers` and `formal-conjectures#9022`;
+`dgrA1` / `(1, 10)` is absent from that `(2, 9)`-only work).
 -/
 module
 
@@ -36,12 +38,15 @@ statement negated by `not_disjoint_golomb_rulers` come from the upstream Google 
 Formal Conjectures specification (`google-deepmind/formal-conjectures`, commit
 `599cfdfc8758`, `FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean`, Apache-2.0;
 re-stated self-contained with zero imports of that repository), alongside self-contained
-`IsSidon`. The remaining four definitions (`dgrA0`, `dgrA1`, `ruler0A`, `ruler0B`) and all
-counterexample and refutation proofs (`not_disjoint_golomb_rulers`, `counterexample_two_nine`,
-`counterexample_one_ten`, and supporting theorems) are introduced by this submission: `dgrA0`
-and `dgrA1` are our explicit counterexample sets at `(2, 9)` and `(1, 10)`, and `ruler0A`,
-`ruler0B` name the two optimal 9-mark Golomb rulers in `{0, ..., 44}` classified in
-`classify_sidon9_Icc0_44`.
+`IsSidon`. The remaining four Lean definitions (`dgrA0`, `dgrA1`, `ruler0A`, `ruler0B`) and
+all counterexample and refutation proofs (`not_disjoint_golomb_rulers`,
+`counterexample_two_nine`, `counterexample_one_ten`, and supporting theorems) are authored in
+this package: `dgrA0` (`{1, ..., 47} \ {2}` at `(2, 9)`) independently proves the 2026-12-02
+disproof of S. M. Phal (`shubhamphal/disjoint-golomb-rulers`; `formal-conjectures#9022`) in a
+separate pure-kernel Lean 4 development; `dgrA1` (`{1, ..., 58} \ {3, 56}` at `(1, 10)`) is
+absent from that `(2, 9)`-only work and from the prior-work sources in `formalization.yaml`;
+and `ruler0A`, `ruler0B` name the two optimal 9-mark Golomb rulers in `{0, ..., 44}`
+classified in `classify_sidon9_Icc0_44`.
 -/
 
 @[expose] public section

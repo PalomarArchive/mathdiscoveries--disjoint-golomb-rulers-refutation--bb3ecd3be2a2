@@ -129,7 +129,7 @@ Expected output: `OK: 8 definitions and 10 theorem types/axioms match.` (matchin
 
 ### External Palomar Comparator
 
-`lakefile.toml` pins only Mathlib `v4.35.0` and does not declare the external Palomar `comparator` extension as a dependency; Palomar Registry submission has not yet been performed. In an environment where the Palomar `comparator` Lake tool for `leanprover/lean4:v4.35.0` is installed, invoke it on the same `10`-theorem manifest (`enable_nanoda: false`):
+`lakefile.toml` pins only Mathlib `v4.35.0` and does not declare the external Palomar `comparator` extension as a dependency; this formalization is published in the Palomar Registry (see the companion archive at `https://mathdiscoveries.org/results/disjoint-golomb-rulers-refutation` for the registry record). In an environment where the Palomar `comparator` Lake tool for `leanprover/lean4:v4.35.0` is installed, invoke it on the same `10`-theorem manifest (`enable_nanoda: false`):
 
 ```bash
 lake comparator --inadvisably-no-sandbox --config comparator.json

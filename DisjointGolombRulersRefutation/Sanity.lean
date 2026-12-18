@@ -10,7 +10,7 @@ public import DisjointGolombRulersRefutation
 /-!
 # Sanity and Non-Vacuity Checks (`DisjointGolombRulersRefutation.Sanity`)
 
-Affirmative tests, negative tests, and concrete non-vacuity witnesses exercising the
+Affirmative tests, negative tests, and a concrete hypothesis-satisfiability witness exercising the
 eight listed definitions shared by `Challenge.lean` and `Solution.lean` (`IsSidon`,
 `IsDGRFamily`, `HasDGRIn`, `IsLeastDGRScope`, `dgrA0`, `dgrA1`, `ruler0A`, `ruler0B`)
 and every compared theorem's hypotheses (internal proof-engine definitions such as
@@ -144,7 +144,7 @@ theorem sanity_neg_rulers_distinct :
     DisjointGolombRulersRefutation.ruler0A ≠ DisjointGolombRulersRefutation.ruler0B := by
   decide
 
-/-- Concrete non-vacuity witness for `classify_sidon9_Icc0_44`: `ruler0A` satisfies all
+/-- Concrete hypothesis-satisfiability witness for `classify_sidon9_Icc0_44`: `ruler0A` satisfies all
 hypotheses (`ruler0A ⊆ Icc 0 44`, `ruler0A.card = 9`, `IsSidon (ruler0A : Set ℕ)`). -/
 theorem classify_sidon9_Icc0_44_nonvacuous :
     ∃ (s : Finset ℕ) (_ : s ⊆ Finset.Icc 0 44) (_ : s.card = 9)
